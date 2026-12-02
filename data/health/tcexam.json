@@ -1,13 +1,13 @@
 {
   "source": "https://github.com/tecnickcom/tcexam",
-  "fetched_at": "2026-11-19T22:17:27.172Z",
+  "fetched_at": "2026-12-02T01:42:41.955Z",
   "stars": 634,
-  "last_push": "2026-11-15T15:37:37Z",
+  "last_push": "2026-12-01T12:57:32Z",
   "latest_release": {
-    "tag": "17.5.3",
-    "date": "2026-11-15T15:37:54Z"
+    "tag": "17.6.2",
+    "date": "2026-11-30T20:18:46Z"
   },
   "license_spdx": null,
-  "open_issues": 5,
+  "open_issues": 1,
   "archived": false
 }
